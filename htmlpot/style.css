@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #e6e9f0;
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+
+/* A4 Page */
+.page {
+    width: 210mm;
+    height: 297mm;
+    background: #fff;
+    display: flex;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.25);
+}
+
+/* Sidebar */
+.sidebar {
+    width: 30%;
+    background: linear-gradient(180deg, #f9f9fb, #e9eaee);
+    color: #090909;
+    padding: 30px 25px;
+}
+
+.profile h1 {
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.profile h3 {
+    margin-top: 5px;
+    font-size: 16px;
+    opacity: 0.9;
+}
+
+.section {
+    margin-top: 30px;
+}
+
+.section h2 {
+    font-size: 18px;
+    border-bottom: 2px solid rgba(255,255,255,0.3);
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+
+.section p, .section li {
+    font-size: 14px;
+    margin-bottom: 6px;
+    opacity: 0.9;
+}
+
+.section ul {
+    margin-left: 18px;
+}
+
+.section ul li {
+    list-style-type: circle;
+}
+
+/* MAIN CONTENT */
+.content {
+    width: 68%;
+    padding: 35px 30px;
+    overflow: hidden;
+}
+
+.box {
+    margin-bottom: 22px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #e0e0e0;
+}
+
+.box h2 {
+    color: #1a237e;
+    font-size: 20px;
+    margin-bottom: 8px;
+    border-left: 4px solid #3949ab;
+    padding-left: 8px;
+}
+
+.box p, .box li {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.item {
+    margin-bottom: 12px;
+}
+
+.item h3 {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.tools {
+    margin-top: 8px;
+    font-style: italic;
+    color: #444;
+}
+
+/* Print Friendly */
+@media print {
+    body {
+        background: none;
+    }
+    .page {
+        box-shadow: none;
+        border-radius: 0;
+    }
+}
